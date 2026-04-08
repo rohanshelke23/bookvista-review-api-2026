@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task 12: Search By Author</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f7fb;
+        color: #1a2a3a;
+      }
+      .page {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 32px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #d7e2f0;
+        border-radius: 8px;
+        padding: 24px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      }
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 12px;
+        font-size: 14px;
+        color: #52657a;
+      }
+      h1 {
+        margin: 0 0 8px 0;
+        font-size: 28px;
+        line-height: 1.25;
+      }
+      p {
+        margin: 0 0 18px 0;
+        color: #314458;
+        font-size: 16px;
+      }
+      pre {
+        margin: 0;
+        padding: 18px;
+        border-radius: 8px;
+        background: #0f172a;
+        color: #e2e8f0;
+        font-size: 14px;
+        line-height: 1.5;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="meta">
+          <span>BookVista: Online Book Review API</span>
+          <span>2026-04-08T17-35-13-613Z</span>
+        </div>
+        <h1>Task 12: Search By Author</h1>
+        <p>Source: client/axiosTasks.js -&gt; searchByAuthorUsingAsyncAwait()</p>
+        <pre>{
+  &quot;searchBy&quot;: &quot;author&quot;,
+  &quot;query&quot;: &quot;Robert C. Martin&quot;,
+  &quot;totalMatches&quot;: 2,
+  &quot;books&quot;: [
+    {
+      &quot;isbn&quot;: &quot;9780132350884&quot;,
+      &quot;title&quot;: &quot;Clean Code&quot;,
+      &quot;author&quot;: &quot;Robert C. Martin&quot;,
+      &quot;category&quot;: &quot;Software Engineering&quot;,
+      &quot;publishedYear&quot;: 2008,
+      &quot;rating&quot;: 4.7,
+      &quot;summary&quot;: &quot;A practical guide to writing readable, maintainable, and professional software.&quot;,
+      &quot;reviews&quot;: {
+        &quot;faculty&quot;: &quot;Excellent reference for students learning software craftsmanship.&quot;
+      }
+    },
+    {
+      &quot;isbn&quot;: &quot;9780134494166&quot;,
+      &quot;title&quot;: &quot;Clean Architecture&quot;,
+      &quot;author&quot;: &quot;Robert C. Martin&quot;,
+      &quot;category&quot;: &quot;Software Architecture&quot;,
+      &quot;publishedYear&quot;: 2017,
+      &quot;rating&quot;: 4.6,
+      &quot;summary&quot;: &quot;Explains how to structure software systems that can survive changing requirements.&quot;,
+      &quot;reviews&quot;: {}
+    }
+  ]
+}</pre>
+      </section>
+    </main>
+  </body>
+</html>

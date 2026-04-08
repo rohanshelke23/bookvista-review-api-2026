@@ -1,0 +1,50 @@
+@baseUrl = http://localhost:5000
+@token = paste-login-token-here
+
+### Task 1: Get the book list available in the shop
+GET {{baseUrl}}/
+
+### Task 2: Get the book by ISBN
+GET {{baseUrl}}/isbn/9780132350884
+
+### Task 3: Get all books by Author
+GET {{baseUrl}}/author/Robert%20C.%20Martin
+
+### Task 4: Get all books based on Title
+GET {{baseUrl}}/title/Clean
+
+### Task 5: Get book Review
+GET {{baseUrl}}/review/9780132350884
+
+### Task 6: Register New user
+POST {{baseUrl}}/register
+Content-Type: application/json
+
+{
+  "username": "student95",
+  "password": "StrongPass@123",
+  "fullName": "Third Year BTech Student",
+  "email": "student95@example.com"
+}
+
+### Task 7: Login as a Registered user
+POST {{baseUrl}}/customer/login
+Content-Type: application/json
+
+{
+  "username": "student95",
+  "password": "StrongPass@123"
+}
+
+### Task 8: Add/Modify a book review
+PUT {{baseUrl}}/customer/auth/review/9780132350884
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "review": "This book helped me understand how professional code should be written."
+}
+
+### Task 9: Delete book review added by that particular user
+DELETE {{baseUrl}}/customer/auth/review/9780132350884
+Authorization: Bearer {{token}}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task 10: Get All Books Using Async Callback Function</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f7fb;
+        color: #1a2a3a;
+      }
+      .page {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 32px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #d7e2f0;
+        border-radius: 8px;
+        padding: 24px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      }
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 12px;
+        font-size: 14px;
+        color: #52657a;
+      }
+      h1 {
+        margin: 0 0 8px 0;
+        font-size: 28px;
+        line-height: 1.25;
+      }
+      p {
+        margin: 0 0 18px 0;
+        color: #314458;
+        font-size: 16px;
+      }
+      pre {
+        margin: 0;
+        padding: 18px;
+        border-radius: 8px;
+        background: #0f172a;
+        color: #e2e8f0;
+        font-size: 14px;
+        line-height: 1.5;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="meta">
+          <span>BookVista: Online Book Review API</span>
+          <span>2026-04-08T17-35-13-613Z</span>
+        </div>
+        <h1>Task 10: Get All Books Using Async Callback Function</h1>
+        <p>Source: client/axiosTasks.js -&gt; getAllBooksUsingAsyncCallback()</p>
+        <pre>{
+  &quot;project&quot;: &quot;BookVista: Online Book Review API&quot;,
+  &quot;totalBooks&quot;: 6,
+  &quot;books&quot;: [
+    {
+      &quot;isbn&quot;: &quot;9780132350884&quot;,
+      &quot;title&quot;: &quot;Clean Code&quot;,
+      &quot;author&quot;: &quot;Robert C. Martin&quot;,
+      &quot;category&quot;: &quot;Software Engineering&quot;,
+      &quot;publishedYear&quot;: 2008,
+      &quot;rating&quot;: 4.7,
+      &quot;summary&quot;: &quot;A practical guide to writing readable, maintainable, and professional software.&quot;,
+      &quot;reviews&quot;: {
+        &quot;faculty&quot;: &quot;Excellent reference for students learning software craftsmanship.&quot;
+      }
+    },
+    {
+      &quot;isbn&quot;: &quot;9781491950296&quot;,
+      &quot;title&quot;: &quot;Designing Data-Intensive Applications&quot;,
+      &quot;author&quot;: &quot;Martin Kleppmann&quot;,
+      &quot;category&quot;: &quot;Distributed Systems&quot;,
+      &quot;publishedYear&quot;: 2017,
+      &quot;rating&quot;: 4.8,
+      &quot;summary&quot;: &quot;A deep introduction to reliable, scalable, and maintainable data systems.&quot;,
+      &quot;reviews&quot;: {
+        &quot;mentor&quot;: &quot;Highly recommended for understanding real-world backend systems.&quot;
+      }
+    },
+    {
+      &quot;isbn&quot;: &quot;9780134494166&quot;,
+      &quot;title&quot;: &quot;Clean Architecture&quot;,
+      &quot;author&quot;: &quot;Robert C. Martin&quot;,
+      &quot;category&quot;: &quot;Software Architecture&quot;,
+      &quot;publishedYear&quot;: 2017,
+      &quot;rating&quot;: 4.6,
+      &quot;summary&quot;: &quot;Explains how to structure software systems that can survive changing requirements.&quot;,
+      &quot;reviews&quot;: {}
+    },
+    {
+      &quot;isbn&quot;: &quot;9780262033848&quot;,
+      &quot;title&quot;: &quot;Introduction to Algorithms&quot;,
+      &quot;author&quot;: &quot;Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein&quot;,
+      &quot;category&quot;: &quot;Algorithms&quot;,
+      &quot;publishedYear&quot;: 2009,
+      &quot;rating&quot;: 4.5,
+      &quot;summary&quot;: &quot;A comprehensive algorithms textbook covering analysis, design, and data structures.&quot;,
+      &quot;reviews&quot;: {
+        &quot;library&quot;: &quot;Best suited for serious algorithm practice and interview preparation.&quot;
+      }
+    },
+    {
+      &quot;isbn&quot;: &quot;9780131103627&quot;,
+      &quot;title&quot;: &quot;The C Programming Language&quot;,
+      &quot;author&quot;: &quot;Brian W. Kernighan, Dennis M. Ritchie&quot;,
+      &quot;category&quot;: &quot;Programming&quot;,
+      &quot;publishedYear&quot;: 1988,
+      &quot;rating&quot;: 4.4,
+      &quot;summary&quot;: &quot;Classic programming book that teaches C with concise explanations and examples.&quot;,
+      &quot;reviews&quot;: {}
+    },
+    {
+      &quot;isbn&quot;: &quot;9781449331818&quot;,
+      &quot;title&quot;: &quot;Learning JavaScript Design Patterns&quot;,
+      &quot;author&quot;: &quot;Addy Osmani&quot;,
+      &quot;category&quot;: &quot;Web Development&quot;,
+      &quot;publishedYear&quot;: 2012,
+      &quot;rating&quot;: 4.3,
+      &quot;summary&quot;: &quot;Explains reusable JavaScript design patterns for better frontend and backend code.&quot;,
+      &quot;reviews&quot;: {
+        &quot;reviewer01&quot;: &quot;Useful for connecting JavaScript theory with project code.&quot;
+      }
+    }
+  ]
+}</pre>
+      </section>
+    </main>
+  </body>
+</html>

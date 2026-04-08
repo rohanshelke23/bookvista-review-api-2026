@@ -1,0 +1,27 @@
+{
+  "name": "bookvista-review-api-2026",
+  "version": "1.0.0",
+  "description": "BookVista online book review REST API for the Node.js and Express graded assignment.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "client": "node client/axiosTasks.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "book-review",
+    "graded-assignment"
+  ],
+  "author": "BTech 3rd Year Student",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
